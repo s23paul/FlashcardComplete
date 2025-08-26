@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Biology Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+  <!-- Top bar -->
+  <div class="top-bar">
+    <a href="biology-flashcard-sidebar.html" class="icon-square"></a>
+    <div class="title">Biology</div>
+  </div>
+
+  <!-- CARD 1 -->
+  <div id="card1" class="card active">
+    <h2>What is photosynthesis?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(1)">Show answer</button>
+    <div id="answer1" class="answer">
+      <p>The process by which green plants use sunlight to convert water and carbon dioxide into glucose and oxygen.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(2)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(2)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div id="card2" class="card">
+    <h2>Define osmosis</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(2)">Show answer</button>
+    <div id="answer2" class="answer">
+      <p>The movement of water molecules across a semipermeable membrane from a region of low solute concentration to high solute concentration.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(3)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(3)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div id="card3" class="card">
+    <h2>What are mitochondria?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(3)">Show answer</button>
+    <div id="answer3" class="answer">
+      <p>Organelles known as the powerhouses of the cell, converting glucose into ATP through cellular respiration.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(4)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(4)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div id="card4" class="card">
+    <h2>What is DNA?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(4)">Show answer</button>
+    <div id="answer4" class="answer">
+      <p>Deoxyribonucleic acid, the molecule that carries genetic information in all living organisms.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(1)">Restart</button>
+      <button class="btn-unknown" onclick="nextCard(1)">Restart</button>
+    </div>
+  </div>
+
+  <!-- Bottom nav -->
+  <div class="nav-bar">
+    <a href="index.html"><div class="nav-icon"></div></a>
+    <a href="biology-flashcard-sidebar.html"><div class="nav-icon"></div></a>
+    <a href="wip.html"><div class="nav-icon"></div></a>
+    <a href="wip.html"><div class="nav-icon"></div></a>
+  </div>
+
+</div>
+
+<script>
+function toggleAnswer(num) {
+  const ans = document.getElementById('answer' + num);
+  ans.style.display = ans.style.display === 'block' ? 'none' : 'block';
+}
+function nextCard(num) {
+  document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
+  document.getElementById('card' + num).classList.add('active');
+}
+</script>
+</body>
+</html>

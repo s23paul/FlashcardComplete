@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Top bar -->
+  <div class="top-bar">
+    <div class="icon-square"></div>
+    <div class="title">Flashcard</div>
+  </div>
+
+  <!-- CARD 1 -->
+  <div id="card1" class="card active">
+    <h2>What is force?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(1)">Show answer</button>
+    <div class="red-box"></div>
+    <div id="answer1" class="answer">
+      <p>Force is defined as a push or pull upon an object resulting from the object's interaction with another object.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(2)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(2)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div id="card2" class="card">
+    <h2>What is kinetic energy?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(2)">Show answer</button>
+    <div class="red-box"></div>
+    <div id="answer2" class="answer">
+      <p>Kinetic energy is the energy an object has because of its motion.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(3)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(3)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div id="card3" class="card">
+    <h2>Define average speed</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(3)">Show answer</button>
+    <div class="red-box"></div>
+    <div id="answer3" class="answer">
+      <p>Average speed = total distance ÷ total time.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(4)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(4)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div id="card4" class="card">
+    <h2>What is potential energy?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(4)">Show answer</button>
+    <div class="red-box"></div>
+    <div id="answer4" class="answer">
+      <p>Potential energy is stored energy due to an object's position or state.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(1)">Restart</button>
+      <button class="btn-unknown" onclick="nextCard(1)">Restart</button>
+    </div>
+  </div>
+
+  <!-- Bottom nav -->
+  <div class="nav-bar">
+    <div class="nav-icon"></div>
+    <div class="nav-icon"></div>
+    <div class="nav-icon"></div>
+    <div class="nav-icon"></div>
+  </div>
+
+  <ul>
+    <li><a href="physics-flashcard.html">Physics</a></li>
+    <li><a href="biology-flashcard.html">Biology</a></li>
+    <li><a href="chemistry-flashcard.html">Chemistry</a></li>
+    <li><a href="astronomy-flashcard.html">Astronomy</a></li>
+    <li><a href="ecology-flashcard.html">Ecology</a></li>
+  </ul>
+
+</div>
+
+<script>
+function toggleAnswer(num) {
+  const ans = document.getElementById('answer' + num);
+  ans.style.display = ans.style.display === 'block' ? 'none' : 'block';
+}
+
+function nextCard(num) {
+  document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
+  document.getElementById('card' + num).classList.add('active');
+}
+</script>
+
+</body>
+</html>

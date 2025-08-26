@@ -1,16 +1,91 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mind Drill - Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #121212;
+      color: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    header {
+      background-color: #1e1e1e;
+      padding: 1rem;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      margin: 0;
+      font-size: clamp(20px, 5vw, 32px);
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+      width: 100%;
+    }
+    .nav-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      max-width: 300px;
+    }
+    .nav-buttons a {
+      display: block;
+      background-color: #0A84FF;
+      color: white;
+      padding: 0.8em;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: clamp(14px, 4vw, 18px);
+      font-weight: bold;
+      transition: background-color 0.2s;
+      text-align: center;
+    }
+    .nav-buttons a:hover {
+      background-color: #006edc;
+    }
+    footer {
+      padding: 1rem;
+      background-color: #1e1e1e;
+      width: 100%;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
-</body>
+  <header>
+    <h1>Mind Drill</h1>
+  </header>
 
+  <main>
+    <p>Select a subject to start drilling your knowledge:</p>
+    <div class="nav-buttons">
+      <a href="chemistry-flashcard.html">Chemistry</a>
+      <a href="biology-flashcard.html">Biology</a>
+      <a href="physics-flashcard.html">Physics</a>
+      <a href="astronomy-flashcard.html">Astronomy</a>
+      <a href="ecology-flashcard.html">Ecology</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Mind Drill. All rights reserved.
+  </footer>
+</body>
 </html>

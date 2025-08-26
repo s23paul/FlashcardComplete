@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Chemistry Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-bar">
+    <a href="chemistry-flashcard-sidebar.html" class="icon-square"></a>
+    <div class="title">Chemistry</div>
+  </div>
+
+  <div id="card1" class="card active">
+    <h2>What is an atom?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(1)">Show answer</button>
+    <div id="answer1" class="answer">
+      <p>The smallest unit of matter that retains the properties of an element.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(2)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(2)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <div id="card2" class="card">
+    <h2>Define covalent bond</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(2)">Show answer</button>
+    <div id="answer2" class="answer">
+      <p>A type of chemical bond where two atoms share one or more pairs of electrons.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(3)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(3)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <div id="card3" class="card">
+    <h2>What is pH?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(3)">Show answer</button>
+    <div id="answer3" class="answer">
+      <p>A scale used to specify the acidity or basicity of an aqueous solution, ranging from 0 to 14.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(4)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(4)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <div id="card4" class="card">
+    <h2>What is a catalyst?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(4)">Show answer</button>
+    <div id="answer4" class="answer">
+      <p>A substance that increases the rate of a chemical reaction without being consumed in the process.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(1)">Restart</button>
+      <button class="btn-unknown" onclick="nextCard(1)">Restart</button>
+    </div>
+  </div>
+
+  <div class="nav-bar">
+    <a href="index.html"><div class="nav-icon"></div></a>
+    <a href="wip.html"><div class="nav-icon"></div></a>
+    <a href="chemistry-flashcard-sidebar.html"><div class="nav-icon"></div></a>
+    <a href="wip.html"><div class="nav-icon"></div></a>
+  </div>
+</div>
+
+<script>
+function toggleAnswer(num){const ans=document.getElementById('answer'+num);ans.style.display=ans.style.display==='block'?'none':'block';}
+function nextCard(num){document.querySelectorAll('.card').forEach(c=>c.classList.remove('active'));document.getElementById('card'+num).classList.add('active');}
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ecology Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div class="container">
+
+  <!-- Top bar -->
+  <div class="top-bar">
+    <a href="ecology-flashcard-sidebar.html" class="icon-square"></a>
+    <div class="title">Ecology</div>
+  </div>
+
+  <!-- CARD 1 -->
+  <div id="card1" class="card active">
+    <h2>What is an ecosystem?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(1)">Show answer</button>
+    <div id="answer1" class="answer">
+      <p>A community of living organisms interacting with each other and their physical environment.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(2)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(2)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div id="card2" class="card">
+    <h2>Define biodiversity</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(2)">Show answer</button>
+    <div id="answer2" class="answer">
+      <p>The variety of life in all its forms, levels, and combinations, including ecosystem, species, and genetic diversity.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(3)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(3)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div id="card3" class="card">
+    <h2>What is a food web?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(3)">Show answer</button>
+    <div id="answer3" class="answer">
+      <p>A network of interconnected food chains showing how energy and nutrients flow through an ecosystem.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(4)">Mark as known</button>
+      <button class="btn-unknown" onclick="nextCard(4)">Mark as unknown</button>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div id="card4" class="card">
+    <h2>What is sustainability?</h2>
+    <button class="show-answer-btn" onclick="toggleAnswer(4)">Show answer</button>
+    <div id="answer4" class="answer">
+      <p>Meeting present needs without compromising the ability of future generations to meet their own needs, especially in resource use and environmental health.</p>
+    </div>
+    <div class="action-buttons">
+      <button class="btn-known" onclick="nextCard(1)">Restart</button>
+      <button class="btn-unknown" onclick="nextCard(1)">Restart</button>
+    </div>
+  </div>
+
+  <!-- Bottom nav -->
+  <div class="nav-bar">
+    <a href="index.html"><div class="nav-icon"></div></a>
+    <a href="wip.html"><div class="nav-icon"></div></a>
+    <a href="wip.html"><div class="nav-icon"></div></a>
+    <a href="ecology-flashcard-sidebar.html"><div class="nav-icon"></div></a>
+  </div>
+
+</div>
+
+<script>
+function toggleAnswer(num) {
+  const ans = document.getElementById('answer' + num);
+  ans.style.display = ans.style.display === 'block' ? 'none' : 'block';
+}
+function nextCard(num) {
+  document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
+  document.getElementById('card' + num).classList.add('active');
+}
+</script>
+</body>
+</html>
