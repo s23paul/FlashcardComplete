@@ -54,6 +54,10 @@ body {
   line-height: 1;
 }
 
+/* Remove underline from top bar hamburger icon link */
+.top-bar a {
+  text-decoration: none;
+}
 
 .title {
   font-size: 5vw;
