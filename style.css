@@ -41,6 +41,15 @@ body {
   left: 4vw;
   transform: translateY(-50%);
   border-radius: 1vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4vw;
+  color: #2C2C2E;
+}
+
+.icon-square::before {
+  content: "☰";
 }
 
 .title {
@@ -154,7 +163,17 @@ h2 {
   border-radius: 1vw;
   touch-action: manipulation;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3vw;
+  color: #2C2C2E;
 }
+
+.nav-icon:nth-child(1)::before { content: "🏠"; }
+.nav-icon:nth-child(2)::before { content: "📚"; }
+.nav-icon:nth-child(3)::before { content: "☰"; }
+.nav-icon:nth-child(4)::before { content: "⚙"; }
 
 ul {
   list-style-type: none;
