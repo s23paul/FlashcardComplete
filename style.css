@@ -49,8 +49,11 @@ body {
 }
 
 .icon-square::before {
-  content: "☰";
+  content: "\2630"; /* Unicode for ☰ */
+  font-family: Arial, sans-serif; /* or a font you know renders it cleanly */
+  line-height: 1;
 }
+
 
 .title {
   font-size: 5vw;
@@ -170,10 +173,17 @@ h2 {
   color: #2C2C2E;
 }
 
-.nav-icon:nth-child(1)::before { content: "🏠"; }
-.nav-icon:nth-child(2)::before { content: "📚"; }
-.nav-icon:nth-child(3)::before { content: "☰"; }
-.nav-icon:nth-child(4)::before { content: "⚙"; }
+/* For main pages where nav-icons are inside <a> tags */
+.nav-bar a:nth-child(1) .nav-icon::before { content: "🏠"; }
+.nav-bar a:nth-child(2) .nav-icon::before { content: "📚"; }
+.nav-bar a:nth-child(3) .nav-icon::before { content: "☰"; }
+.nav-bar a:nth-child(4) .nav-icon::before { content: "⚙"; }
+
+/* For sidebar pages where nav-icons are direct children */
+.nav-bar .nav-icon:nth-child(1)::before { content: "🏠"; }
+.nav-bar .nav-icon:nth-child(2)::before { content: "📚"; }
+.nav-bar .nav-icon:nth-child(3)::before { content: "☰"; }
+.nav-bar .nav-icon:nth-child(4)::before { content: "⚙"; }
 
 ul {
   list-style-type: none;
