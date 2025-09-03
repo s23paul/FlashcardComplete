@@ -186,3 +186,13 @@ ul li a:hover {
   background-color: #5a5a5c;
 }
 
+.red-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Fills the entire box, may crop edges */
+  border-radius: 2vw;  /* Matches the .red-box corners */
+  display: block;      /* Removes unwanted gaps */
+}
+
+
+
