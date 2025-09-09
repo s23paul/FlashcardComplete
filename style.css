@@ -182,13 +182,13 @@ h2 {
   text-decoration: none; /* Remove underlines from navigation links */
 }
 .nav-bar a:nth-child(1) .nav-icon::before { content: "🏠︎"; }
-.nav-bar a:nth-child(2) .nav-icon::before { content: "📚"; }
+.nav-bar a:nth-child(2) .nav-icon::before { content: "📑"; }
 .nav-bar a:nth-child(3) .nav-icon::before { content: "?"; }
 .nav-bar a:nth-child(4) .nav-icon::before { content: "⚙"; }
 
 /* For sidebar pages where nav-icons are direct children */
 .nav-bar .nav-icon:nth-child(1)::before { content: "🏠︎"; }
-.nav-bar .nav-icon:nth-child(2)::before { content: "📚"; }
+.nav-bar .nav-icon:nth-child(2)::before { content: "📑"; }
 .nav-bar .nav-icon:nth-child(3)::before { content: "?"; }
 .nav-bar .nav-icon:nth-child(4)::before { content: "⚙"; }
 
