@@ -225,7 +225,7 @@ ul li a:hover {
 .red-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Fills the entire box, may crop edges */
+  object-fit: contain; /* Fills the entire box, may crop edges */
   border-radius: 2vw;  /* Matches the .red-box corners */
   display: block;      /* Removes unwanted gaps */
 }
